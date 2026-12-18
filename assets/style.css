@@ -196,3 +196,50 @@ footer { background:#312c48; color:#fff; }
         min-height: 64px;
     }
 }
+/* =========================================
+   Homepage Anniversary, Mission and Vision
+   ========================================= */
+
+.anniversary-label {
+    display: inline-block;
+    background: #f5ca43;
+    color: #791623;
+    padding: 7px 15px;
+    margin-bottom: 18px;
+    border-left: 4px solid #a91e29;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 750;
+    letter-spacing: 0.3px;
+}
+
+.vision-block {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 2px solid var(--gold);
+}
+
+.vision-block p:not(.mission-kn) {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.welcome {
+    align-items: start;
+}
+
+@media (max-width: 620px) {
+
+    .anniversary-label {
+        font-size: 0.78rem;
+        padding: 6px 12px;
+    }
+
+    .vision-block {
+        margin-top: 18px;
+        padding-top: 16px;
+    }
+
+}
