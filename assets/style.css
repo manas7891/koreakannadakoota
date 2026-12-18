@@ -99,3 +99,100 @@ footer { background:#312c48; color:#fff; }
   .footer-inner { align-items:flex-start; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+/* =========================================
+   Executive Team and Advisory Board
+   ========================================= */
+
+.team-section {
+    padding-block: 52px 0;
+}
+
+.team-heading {
+    margin-bottom: 29px;
+}
+
+.team-heading h2 {
+    color: var(--red-dark);
+}
+
+.team-group + .team-group {
+    margin-top: 33px;
+}
+
+.team-group h3 {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    color: var(--red-dark);
+    font-size: 1.45rem;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold);
+}
+
+.team-group h3 span {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 650;
+}
+
+/* Team member grid */
+
+.team-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.team-grid li {
+    display: flex;
+    align-items: center;
+    min-height: 88px;
+    padding: 17px 15px;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--red);
+    border-radius: 5px;
+    background: var(--cream);
+    font-size: 0.98rem;
+    line-height: 1.45;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+
+/* Advisory Board */
+
+.advisory-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.advisory-grid li {
+    border-left-color: var(--gold);
+    background: var(--paper);
+}
+
+/* Tablet layout */
+
+@media (max-width: 850px) {
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 480px) {
+    .team-section {
+        padding-top: 32px;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-grid li {
+        min-height: 64px;
+    }
+}
